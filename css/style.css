@@ -1,36 +1,81 @@
-﻿body {
+﻿
+/* =================================
+   CONFIGURAÇÕES GERAIS DA PÁGINA
+================================= */
+
+body {
     min-height: 100vh;
-    background-image: url("../images/fundo-pergaminho.jpg");
+    margin: 0;
+    background-image: url("../images/fundo2.png");
     background-size: cover;
-    background-position: center 15%;
+    background-position: center 10%;
+    height: 100vh;
 }
 
-.texto-fogo {
-    color: #fa2828;
-    text-shadow: 0 0 10px #000000, 0 0 2px #fa2828, 0 0 1px #ff0000;
+/* =================================
+   CABEÇALHO
+================================= */
+
+h1 {
     text-align: center;
-    max-width: 500px;
-    margin-left: auto;
-    margin-right: 40px;
-    font-size: 18px;
-    line-height: 1.4;
+    color: #e8b66a;
+    text-shadow: 0 0 200px #000000, 0 0 2px #ff0000, 0 0 1px #eead7f;
+    font-size: 60px;
+}
+
+/* =================================
+   CONTEÚDO PRINCIPAL
+================================= */
+
+.conteudo-principal {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+}
+
+.imagem-artorias {
+
+    width: 450px;
 }
 
 main {
     margin-top: -80px;
 }
 
-h1 {
+/* =================================
+   PAINEL DE HISTÓRIA
+================================= */
+
+.painel-historia {
+    width: 760px;
+    max-width: 100%;
+    margin: 0;
     text-align: center;
-    color: #000000;
-    text-shadow: 0 0 100px #ff0000, 0 0 2px #fa2828, 0 0 1px #ff0000;
+    background-color: rgba(25, 13, 7, 0.90);
+    border: 2px solid #bd8735;
+    padding: 20px;
+    box-sizing: border-box;
 }
 
-.pergaminho {
 
-    width: 650px;
-    background-color: #6a3308
+.painel-historia h2 {
+        color: #e8b66a;
+        font-size: 32px;
+        text-align: center;
+        margin-top: 0;
+}   
+
+/* =================================
+   TEXTOS DA HISTÓRIA
+================================= */
+
+.texto-historia {
+    color: #f0d5a0;
+    text-shadow: 0 0 5px #000000;
+    text-align: center;
+    max-width: none;
+    margin: 0 0 12px;
+    font-size: 15px;
+    line-height: 1.35;
 }
-
-    
-
