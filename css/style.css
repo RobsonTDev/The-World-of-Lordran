@@ -24,6 +24,20 @@ h1 {
 }
 
 /* =================================
+    MENU DE NAVEGAÇÃO
+================================== */
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+/* =================================
    CONTEÚDO PRINCIPAL
 ================================= */
 
