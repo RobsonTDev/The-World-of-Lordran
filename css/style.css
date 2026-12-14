@@ -68,19 +68,27 @@ nav a {
 ================================= */
 
 .conteudo-principal {
+    position: relative;
+    width: 100%;
     display: flex;
-    align-items: center;
     justify-content: center;
-    gap: 25px;
+    align-items: center;
 }
 
 .imagem-artorias {
+    position: absolute;
+    left: 2%;
+    width: 350px;
+}
 
-    width: 450px;
+.imagem-ornstein {
+    position: absolute;
+    right: 2%;
+    width: 480px;
 }
 
 main {
-    margin-top: -80px;
+    margin-top: 50px;
 }
 
 /* =================================
@@ -99,45 +107,6 @@ main {
     box-sizing: border-box;
     box-shadow: 0 0 12px rgba(190, 120, 35, 0.20), inset 0 0 20px rgba(160, 90, 25, 0.10);
 }
-
-
-.canto {
-    position: absolute;
-    width: 38px;
-    height: 38px;
-    border-color: #e0ad50;
-    border-style: solid;
-    border-width: 2px 0 0 2px;
-    box-shadow: -2px -2px 7px rgba(224, 173, 80, 0.25);
-}
-
-/* Canto superior esquerdo */
-.canto-superior-esquerdo {
-    top: 0;
-    left: 0;
-}
-
-/* Canto superior direito */
-.canto-superior-direito {
-    top: 0;
-    right: 0;
-    transform: rotate(90deg);
-}
-
-/* Canto inferior direito */
-.canto-inferior-direito {
-    bottom: 0;
-    right: 0;
-    transform: rotate(180deg);
-}
-
-/* Canto inferior esquerdo */
-.canto-inferior-esquerdo {
-    bottom: 0;
-    left: 0;
-    transform: rotate(270deg);
-}
-
 
 .painel-historia h2 {
         color: #e8b66a;
@@ -158,22 +127,4 @@ main {
     margin: 0 0 12px;
     font-size: 15px;
     line-height: 1.35;
-}
-
-.ornamento {
-    position: absolute;
-    left: 50%;
-    width: 50px;
-    height: 2px;
-    background: linear-gradient( to right, transparent, #e0ad50, transparent );
-    transform: translateX(-50%);
-    box-shadow: 0 0 6px rgba(224, 173, 80, 0.5);
-}
-
-.ornamento-topo {
-    top: 12px;
-}
-
-.ornamento-base {
-    bottom: 12px;
 }
