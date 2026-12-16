@@ -136,7 +136,7 @@ main {
 @media (max-width: 480px) {
 
     h1 {
-        font-size: 36px;
+        font-size: 34px;
     }
 
     nav ul {
@@ -145,5 +145,6 @@ main {
         align-items: center;
         gap: 15px;
         flex-wrap: wrap;
+        
     }
 }
