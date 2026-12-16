@@ -136,6 +136,14 @@ main {
 @media (max-width: 480px) {
 
     h1 {
-        font-size: 0px;
+        font-size: 36px;
+    }
+
+    nav ul {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 15px;
+        flex-wrap: wrap;
     }
 }
