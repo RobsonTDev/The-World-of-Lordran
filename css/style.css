@@ -135,8 +135,12 @@ main {
 
 @media (max-width: 480px) {
 
+    main {
+        margin-top: 20px;
+    }
+
     h1 {
-        font-size: 34px;
+        font-size: 32px;
     }
 
     nav ul {
@@ -145,6 +149,25 @@ main {
         align-items: center;
         gap: 15px;
         flex-wrap: wrap;
-        
+    }
+
+    nav a {
+        font-size: 12px;
+        padding: 5px 8px;
+    }
+
+    .painel-historia {
+        width: 85%;
+        min-height: 400px;
+        max-height: 600px;
+    }
+
+    .painel-historia h2 {
+        font-size: 18px;
+    }
+
+    .texto-historia {
+        font-size: 13px;
+        line-height: 1.3;
     }
 }
