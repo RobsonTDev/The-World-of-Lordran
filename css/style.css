@@ -59,7 +59,7 @@ nav {
         color: #e8c58e;
         text-decoration: none;
         font-size: 13px;
-        background-color: rgba(25, 13, 7, 0.85);
+        background: linear-gradient( 180deg, #49331e 0%, #302012 45%, #1b1009 100% );
         border: 1px solid #bd8735;
         border-radius: 10px;
         padding: 10px 14px;
@@ -88,7 +88,7 @@ nav {
 
 .imagem-ornstein {
     position: absolute;
-    right: 2%;
+    right: 8%;
     width: 480px;
 }
 
