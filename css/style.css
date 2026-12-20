@@ -60,13 +60,18 @@ nav {
         text-decoration: none;
         font-size: 13px;
         background: linear-gradient( 180deg, #49331e 0%, #302012 45%, #1b1009 100% );
-        border: 1px solid #bd8735;
+        border: 1px solid #d09a45;
         border-radius: 10px;
         padding: 10px 14px;
         display: block;
         width: 110px;
-        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.7), inset 0 1px 2px rgba(255, 210, 130, 0.25);
+        box-shadow: 0 0 6px rgba(208, 154, 69, 0.25), 0 4px 8px rgba(0, 0, 0, 0.7), inset 0 1px 2px rgba(255, 210, 130, 0.25);
     }
+
+        nav a:hover {
+            border-color: #e8b66a;
+            box-shadow: 0 0 10px rgba(232, 182, 106, 0.45), 0 4px 10px rgba(0, 0, 0, 0.7), inset 0 1px 3px rgba(255, 220, 150, 0.35);
+        }
 
 /* =================================
    CONTEÚDO PRINCIPAL
