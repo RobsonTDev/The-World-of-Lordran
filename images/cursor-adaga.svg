@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="32"
+     height="32"
+     viewBox="0 0 32 32">
+
+    <!-- Lâmina -->
+    <path d="M3 3 L19 15 L15 19 Z"
+          fill="#d9e0e5"
+          stroke="#a87932"
+          stroke-width="0.8"/>
+
+    <!-- Reflexo da lâmina -->
+    <path d="M4 4 L17 15"
+          fill="none"
+          stroke="#ffffff"
+          stroke-width="1"/>
+
+    <!-- Guarda -->
+    <path d="M13 19 L19 13 L21 15 L15 21 Z"
+          fill="#bd8735"
+          stroke="#70451d"
+          stroke-width="0.8"/>
+
+    <!-- Cabo -->
+    <path d="M17 19 L22 24"
+          stroke="#49301c"
+          stroke-width="3"
+          stroke-linecap="round"/>
+
+    <!-- Detalhes do cabo -->
+    <path d="M18 18 L23 23"
+          stroke="#d09a45"
+          stroke-width="1"
+          stroke-linecap="round"/>
+
+    <!-- Pomo -->
+    <circle cx="24" cy="25" r="2"
+            fill="#bd8735"
+            stroke="#70451d"
+            stroke-width="0.8"/>
+</svg>

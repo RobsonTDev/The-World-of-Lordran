@@ -10,6 +10,7 @@ body {
     background-size: cover;
     background-position: center 45%;
     height: 100vh;
+    cursor: url("../images/cursor-adaga.svg") 3 3, auto;
 }
 
 /* =================================
@@ -141,6 +142,23 @@ main {
     line-height: 1.35;
 }
 
+.redes-sociais {
+    position: absolute;
+    right: 5%;
+    top: 55%;
+    transform: translateY(-50%);
+}
+
+    .redes-sociais ul {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 22px;
+        list-style: none;
+        padding: 0;
+        margin: 0;
+    }
+
 .icone-social {
     width: 45px;
     height: 45px;
@@ -172,6 +190,10 @@ main {
     clip: rect(0, 0, 0, 0);
     white-space: nowrap;
     border: 0;
+}
+
+a, button {
+    cursor: url("../images/cursor-adaga.svg") 3 3, auto;
 }
 
 /* =================================
