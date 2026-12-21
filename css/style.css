@@ -91,13 +91,15 @@ nav {
 .imagem-artorias {
     position: absolute;
     left: 2%;
-    width: 350px;
+    width: 345px;
+    transform: translateY(-30px);
 }
 
 .imagem-ornstein {
     position: absolute;
     right: 8%;
     width: 480px;
+    transform: translateY(-35px);
 }
 
 main {
