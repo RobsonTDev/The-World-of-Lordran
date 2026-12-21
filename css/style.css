@@ -114,12 +114,15 @@ main {
     max-width: 100%;
     margin: 0;
     text-align: center;
-    background-color: rgba(25, 13, 7, 0.90);
-    border: 2px solid #bd8735;
-    padding: 20px;
+    background: rgba(15, 10, 7, 0.55);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    border: 1px solid rgba(208, 154, 69, 0.18);
+    border-radius: 12px;
+    padding: 10px 60px 55px;
     box-sizing: border-box;
-    box-shadow: 0 0 12px rgba(190, 120, 35, 0.20), inset 0 0 20px rgba(160, 90, 25, 0.10);
 }
+
 
     .painel-historia h2 {
         color: #e8b66a;
@@ -137,9 +140,9 @@ main {
     text-shadow: 0 0 5px #000000;
     text-align: center;
     max-width: none;
-    margin: 0 0 12px;
-    font-size: 15px;
-    line-height: 1.35;
+    margin: 0 0 16px;
+    font-size: 16px;
+    line-height: 1.1;
 }
 
 .redes-sociais {
