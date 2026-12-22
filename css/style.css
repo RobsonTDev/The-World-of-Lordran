@@ -140,7 +140,7 @@ main {
 .texto-historia {
     color: #f0d5a0;
     text-shadow: 0 0 5px #000000;
-    text-align: center;
+    text-align: justify;
     max-width: none;
     margin: 0 0 16px;
     font-size: 16px;
