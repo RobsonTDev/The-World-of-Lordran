@@ -201,10 +201,15 @@ a, button {
     cursor: url("../images/cursor-adaga.svg") 3 3, auto;
 }
 
+.historia-mobile {
+    display: none;
+}
+
+
+
 /* =================================
    RESPONSIVIDADE - CELULAR
 ================================= */
-
 @media (max-width: 480px) {
 
     main {
@@ -229,22 +234,27 @@ a, button {
     }
 
     .painel-historia {
+        display: none;
         width: 85%;
         min-height: 400px;
         max-height: 600px;
     }
 
-        .painel-historia h2 {
-            font-size: 18px;
-        }
-
-    .texto-historia {
-        font-size: 13px;
-        line-height: 1.3;
-    }
-
     .imagem-artorias,
     .imagem-ornstein {
         display: none;
+    }
+
+    .historia-mobile {
+        display: block;
+    }
+
+    .miniaturas-historia {
+        display: flex;
+        justify-content: center;
+        gap: 10px;
+        width: 100%;
+        padding: 0 10px;
+        box-sizing: border-box;
     }
 }
