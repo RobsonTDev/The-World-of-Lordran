@@ -260,7 +260,19 @@ a, button {
 
     .miniatura-historia {
         min-height: 320px;
+        background-color: rgba(15, 10, 7, 0.75);
+        border: 1px solid #d09a45;
+        border-radius: 10px;
+        background-image: url("../images/artorias2.jpg");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        color: #e8b66a;
     }
+
+        .miniatura-historia:last-child {
+            background-image: url("../images/ornstein2.jpg");
+        }
 
     .redes-sociais {
         position: static;
