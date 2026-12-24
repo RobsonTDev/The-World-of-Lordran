@@ -274,6 +274,11 @@ a, button {
             background-image: url("../images/ornstein2.jpg");
         }
 
+        .miniatura-historia h3 {
+            color: #e8b66a;
+            text-shadow: 2px 2px 4px #000000;
+        }
+
     .redes-sociais {
         position: static;
         margin-top: 30px;
