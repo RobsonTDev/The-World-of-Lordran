@@ -257,4 +257,21 @@ a, button {
         padding: 0 10px;
         box-sizing: border-box;
     }
+
+    .miniatura-historia {
+        min-height: 320px;
+    }
+
+    .redes-sociais {
+        position: static;
+    }
+
+    .redes-sociais ul {
+        flex-direction: row;
+    }
+
+    .icone-social {
+        width: 32px;
+        height: 32px;
+    }
 }
