@@ -296,3 +296,109 @@ a, button {
         height: 28px;
     }
 }
+
+/* MOBILE HORIZONTAL */
+@media (max-height: 480px) and (orientation: landscape) {
+
+    body {
+        min-height: 100vh;
+        height: auto;
+        background-position: center;
+    }
+
+    h1 {
+        font-size: 28px;
+        margin-top: 10px;
+    }
+
+    .assinatura {
+        font-size: 9px;
+        margin-top: 5px;
+    }
+
+    nav {
+        margin-top: 15px;
+    }
+
+        nav ul {
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            font-size: 11px;
+            padding: 5px 8px;
+        }
+
+    main {
+        margin-top: 15px;
+    }
+
+    /* Esconde os elementos exclusivos do desktop */
+    .painel-historia {
+        display: none;
+    }
+
+    .imagem-artorias,
+    .imagem-ornstein {
+        display: none;
+    }
+
+    /* Ativa a versão mobile */
+    .historia-mobile {
+        display: block;
+        width: 100%;
+    }
+
+    .miniaturas-historia {
+        display: flex;
+        justify-content: center;
+        gap: 12px;
+        width: 100%;
+        padding: 0 15px;
+        box-sizing: border-box;
+    }
+
+    .miniatura-historia {
+        width: 42%;
+        height: 55vh;
+        min-height: 150px;
+        padding: 8px;
+        background-color: rgba(15, 10, 7, 0.75);
+        border: 1px solid #d09a45;
+        border-radius: 10px;
+        background-image: url("../images/artorias3.jpg");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        color: #e8b66a;
+    }
+
+        .miniatura-historia:last-child {
+            background-image: url("../images/ornstein2.jpg");
+        }
+
+        .miniatura-historia h3 {
+            color: #e8b66a;
+            text-shadow: 2px 2px 4px #000000;
+            font-size: 15px;
+        }
+
+    .redes-sociais {
+        position: static;
+        transform: none;
+        margin-top: 15px;
+        width: 100%;
+    }
+
+        .redes-sociais ul {
+            flex-direction: row;
+            justify-content: center;
+            gap: 18px;
+        }
+
+    .icone-social {
+        width: 25px;
+        height: 25px;
+    }
+}
