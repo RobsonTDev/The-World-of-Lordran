@@ -289,7 +289,7 @@ a, button {
 
         .miniatura-historia:last-child {
             background-image: url("../images/ornstein2.jpg");
-            animation-delay: 1s;
+            animation-delay: 1.7s;
         }
 
         .miniatura-historia h3 {
