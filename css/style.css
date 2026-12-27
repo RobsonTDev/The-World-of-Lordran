@@ -209,7 +209,19 @@ a, button {
     display: none;
 }
 
+@keyframes flutuar {
+    0% {
+        transform: translateY(0);
+    }
 
+    50% {
+        transform: translateY(-8px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
 
 /* =================================
    RESPONSIVIDADE - CELULAR
@@ -272,10 +284,12 @@ a, button {
         background-position: center;
         background-repeat: no-repeat;
         color: #e8b66a;
+        animation: flutuar 4s ease-in-out infinite;
     }
 
         .miniatura-historia:last-child {
             background-image: url("../images/ornstein2.jpg");
+            animation-delay: 1s;
         }
 
         .miniatura-historia h3 {
@@ -376,10 +390,12 @@ a, button {
         background-position: center;
         background-repeat: no-repeat;
         color: #e8b66a;
+        animation: flutuar 4s ease-in-out infinite;
     }
 
         .miniatura-historia:last-child {
             background-image: url("../images/ornstein2.jpg");
+            animation-delay: 1s;
         }
 
         .miniatura-historia h3 {
@@ -406,3 +422,4 @@ a, button {
         height: 25px;
     }
 }
+
