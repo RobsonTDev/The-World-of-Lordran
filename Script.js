@@ -9,3 +9,7 @@ cartoes.forEach(function (cartao) {
         modal.classList.add("aberto");
     });
 }); 
+
+voltar.addEventListener("click", function () {
+    modal.classList.remove("aberto");
+});
