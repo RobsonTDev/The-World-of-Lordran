@@ -1,22 +1,30 @@
 ﻿
-/* =================================
+/* ==========================================
    CONFIGURAÇÕES GERAIS DA PÁGINA
-================================= */
+   Define o tamanho mínimo da página, remove
+   as margens padrão e configura o fundo,
+   incluindo a imagem e o cursor personalizado.
+========================================== */
 
 body {
     min-height: 100vh;
+    height: 100vh;
     margin: 0;
+    /* Imagem de fundo com camada escura */
     background-image: linear-gradient( rgba(0, 0, 0, 0.10), rgba(0, 0, 0, 0.10) ), url("../images/firelink-fundo.jpg");
     background-size: cover;
     background-position: center 45%;
-    height: 100vh;
+    /* Cursor personalizado */
     cursor: url("../images/cursor-adaga.svg") 3 3, auto;
 }
 
-/* =================================
+/* ==========================================
    CABEÇALHO
-================================= */
+   Define a aparência do título principal
+   e da assinatura do desenvolvedor.
+========================================== */
 
+/* Título principal */
 h1 {
     text-align: center;
     color: #e8b66a;
@@ -26,6 +34,7 @@ h1 {
     letter-spacing: 1px;
 }
 
+/* Assinatura do desenvolvedor */
 .assinatura {
     display: block;
     text-align: center;
@@ -36,16 +45,20 @@ h1 {
     opacity: 0.85;
 }
 
-/* =================================
-    MENU DE NAVEGAÇÃO
-================================== */
+/* ==========================================
+   MENU DE NAVEGAÇÃO
+   Organiza os links do menu e define a
+   aparência dos botões e seus efeitos.
+========================================== */
 
+/* Estrutura e posicionamento do menu */
 nav {
     margin-top: 38px;
     position: relative;
     z-index: 2;
 }
 
+    /* Organização dos itens de navegação */
     nav ul {
         display: flex;
         justify-content: center;
@@ -56,11 +69,12 @@ nav {
         margin: 0;
     }
 
+    /* Aparência dos botões do menu */
     nav a {
         color: #e8c58e;
         text-decoration: none;
         font-size: 13px;
-        background: linear-gradient( 180deg, #49331e 0%, #302012 45%, #1b1009 100% );
+        background: linear-gradient(180deg, #49331e 0%, #302012 45%, #1b1009 100%);
         border: 1px solid #d09a45;
         border-radius: 10px;
         padding: 10px 14px;
@@ -74,23 +88,27 @@ nav {
         white-space: nowrap;
     }
 
+        /* Efeito visual ao passar o cursor */
         nav a:hover {
             border-color: #e8b66a;
             box-shadow: 0 0 10px rgba(232, 182, 106, 0.45), 0 4px 10px rgba(0, 0, 0, 0.7), inset 0 1px 3px rgba(255, 220, 150, 0.35);
             transform: translateY(-4px);
         }
 
+        /* Dimensões dos ícones do menu */
         nav a svg {
             flex-shrink: 0;
             width: 18px;
             height: 18px;
         }
 
-
-/* =================================
+/* ==========================================
    CONTEÚDO PRINCIPAL
-================================= */
+   Controla o posicionamento da área central,
+   incluindo as imagens de Artorias e Ornstein.
+========================================== */
 
+/* Estrutura da área principal */
 .conteudo-principal {
     position: relative;
     width: 100%;
@@ -99,6 +117,7 @@ nav {
     align-items: center;
 }
 
+/* Posicionamento da imagem de Artorias */
 .imagem-artorias {
     position: absolute;
     left: 2%;
@@ -106,6 +125,7 @@ nav {
     transform: translateY(-30px);
 }
 
+/* Posicionamento da imagem de Ornstein */
 .imagem-ornstein {
     position: absolute;
     right: 8%;
@@ -113,14 +133,18 @@ nav {
     transform: translateY(-35px);
 }
 
+/* Espaçamento superior do conteúdo principal */
 main {
     margin-top: 50px;
 }
 
-/* =================================
+/* ==========================================
    PAINEL DE HISTÓRIA
-================================= */
+   Define o tamanho, posicionamento e aparência
+   do painel translúcido de apresentação.
+========================================== */
 
+/* Estrutura e aparência do painel */
 .painel-historia {
     position: relative;
     width: 760px;
@@ -136,7 +160,7 @@ main {
     box-sizing: border-box;
 }
 
-
+    /* Título interno do painel */
     .painel-historia h2 {
         color: #e8b66a;
         font-size: 32px;
@@ -144,9 +168,11 @@ main {
         margin-top: 0;
     }
 
-/* =================================
+/* ==========================================
    TEXTOS DA HISTÓRIA
-================================= */
+   Define a tipografia, alinhamento, cores
+   e espaçamento dos textos narrativos.
+========================================== */
 
 .texto-historia {
     color: #f0d5a0;
@@ -158,6 +184,13 @@ main {
     line-height: 1.1;
 }
 
+/* ==========================================
+   REDES SOCIAIS
+   Controla o posicionamento dos ícones,
+   a organização dos links e seus estilos.
+========================================== */
+
+/* Posicionamento do conjunto de ícones */
 .redes-sociais {
     position: absolute;
     right: 5%;
@@ -165,6 +198,7 @@ main {
     transform: translateY(-50%);
 }
 
+    /* Organização dos ícones em coluna */
     .redes-sociais ul {
         display: flex;
         flex-direction: column;
@@ -175,12 +209,14 @@ main {
         margin: 0;
     }
 
+/* Dimensões dos ícones */
 .icone-social {
     width: 38px;
     height: 38px;
     display: block;
 }
 
+/* Aparência dos links */
 .redes-sociais a {
     background: none;
     border: none;
@@ -190,12 +226,20 @@ main {
     border-radius: 0;
 }
 
+    /* Remove efeitos do menu nos links sociais */
     .redes-sociais a:hover {
         background: none;
         border: none;
         box-shadow: none;
     }
 
+/* ==========================================
+   ACESSIBILIDADE E CURSOR
+   Define recursos de acessibilidade para
+   leitores de tela e o cursor personalizado.
+========================================== */
+
+/* Texto disponível para leitores de tela */
 .sr-only {
     position: absolute;
     width: 1px;
@@ -208,25 +252,43 @@ main {
     border: 0;
 }
 
-a, button {
+/* Cursor personalizado em links e botões */
+a,
+button {
     cursor: url("../images/cursor-adaga.svg") 3 3, auto;
 }
+
+/* ==========================================
+   VERSÃO MOBILE DAS HISTÓRIAS
+   Oculta inicialmente o conteúdo adaptado
+   para dispositivos móveis.
+========================================== */
 
 .historia-mobile {
     display: none;
 }
 
-/* =================================
-   CONTROLE DA JANELA DE HISTÓRIA
-================================= */
+/* ==========================================
+   CONTROLE DOS MODAIS
+   Define a visibilidade das janelas de
+   história conforme seu estado de abertura.
+========================================== */
 
+/* Estado inicial: modal oculto */
 .modal-historia {
     display: none;
 }
 
+    /* Estado ativo: modal visível */
     .modal-historia.aberto {
         display: block;
     }
+
+/* ==========================================
+   ANIMAÇÃO DOS ELEMENTOS
+   Cria um movimento vertical suave utilizado
+   nas miniaturas das histórias.
+========================================== */
 
 @keyframes flutuar {
     0% {
