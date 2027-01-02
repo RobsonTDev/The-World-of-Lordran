@@ -304,14 +304,19 @@ button {
     }
 }
 
-
 /* =================================
    RESPONSIVIDADE - CELULAR
 ================================= */
+
 @media (max-width: 480px) {
 
+   /* ==========================================
+      MODAL DE HISTÓRIA - CELULAR
+      Define a exibição, o fundo e a moldura
+      da janela de história em telas pequenas.
+   ========================================== */
+
     .modal-historia {
-        display: none;
         position: fixed;
         inset: 0;
         z-index: 1000;
@@ -327,10 +332,14 @@ button {
         box-sizing: border-box;
     }
 
-        .modal-historia.aberto {
-            display: block;
-        }
 
+    /* ==========================================
+       CONTEÚDO DO MODAL - CELULAR
+       Organiza o título, o espaço interno e
+       a rolagem vertical das histórias.
+    ========================================== */
+
+    /* Título da história */
     .titulo-modal {
         color: #e8b66a;
         text-align: center;
@@ -339,6 +348,7 @@ button {
         margin-bottom: 25px;
     }
 
+    /* Área interna e rolagem do modal */
     .modal-conteudo {
         height: 100%;
         min-height: 0;
@@ -347,6 +357,13 @@ button {
         overflow-y: auto;
     }
 
+    /* ==========================================
+       CAIXA DE TEXTO - MODAL MOBILE
+       Define o fundo, a moldura, o espaçamento
+       e a aparência dos textos da história.
+    ========================================== */
+
+    /* Caixa que envolve o texto narrativo */
     .texto-modal {
         width: calc(100% - 12px);
         box-sizing: border-box;
@@ -357,6 +374,7 @@ button {
         border-radius: 10px;
     }
 
+    /* Formatação dos parágrafos no modal */
     .texto-historia {
         color: #f0d5a0;
         font-size: 17px;
@@ -365,40 +383,35 @@ button {
         margin-bottom: 18px;
     }
 
+    /* ==========================================
+       BOTÃO DE FECHAMENTO - OSSO DO REGRESSO
+       Define a aparência do botão, o tamanho
+       da imagem e os efeitos de interação.
+    ========================================== */
+
+    /* Estrutura do botão */
     .fechar-modal {
+        position: relative;
         background: transparent;
         border: none;
         padding: 5px;
         cursor: pointer;
         transition: transform 0.25s ease, filter 0.25s ease;
-        position: relative;
     }
 
+        /* Imagem do Osso do Regresso */
         .fechar-modal img {
-            width: 60px;
-            height: 60px;
+            width: 75px;
+            height: 75px;
             object-fit: contain;
             display: block;
         }
 
-        .fechar-modal:hover {
-            transform: scale(1.12);
-            filter: drop-shadow(0 0 8px #e8b66a);
-        }
-
-        .fechar-modal:active {
-            transform: scale(0.92);
-        }
-    /* =================================
-     INDICADOR DE FECHAMENTO DO MODAL
-     Posiciona o X no canto superior
-     direito da imagem do Osso do Regresso.
-     ================================= */
-
+    /* Indicador de fechamento: X */
     .icone-fechar {
         position: absolute;
-        top: 14px;
-        right: 5px;
+        top: 10px;
+        right: 12px;
         color: #e8b66a;
         font-size: 19px;
         font-weight: bold;
@@ -406,16 +419,34 @@ button {
         pointer-events: none;
     }
 
+    /* Efeito ao passar o cursor */
+    .fechar-modal:hover {
+        transform: scale(1.12);
+        filter: drop-shadow(0 0 8px #e8b66a);
+    }
 
+    /* Efeito ao pressionar */
+    .fechar-modal:active {
+        transform: scale(0.92);
+    }
 
+    /* ==========================================
+       CABEÇALHO E NAVEGAÇÃO - CELULAR
+       Redimensiona o título e adapta o menu
+       para ocupar melhor o espaço disponível.
+    ========================================== */
+
+    /* Espaçamento do conteúdo principal */
     main {
         margin-top: 20px;
     }
 
+    /* Redimensionamento do título */
     h1 {
         font-size: 32px;
     }
 
+    /* Organização dos botões de navegação */
     nav ul {
         display: flex;
         justify-content: center;
@@ -424,11 +455,19 @@ button {
         flex-wrap: wrap;
     }
 
+    /* Ajuste dos botões do menu */
     nav a {
         font-size: 12px;
         padding: 5px 8px;
     }
 
+    /* ==========================================
+       PAINEL E PERSONAGENS - CELULAR
+       Oculta os elementos da versão desktop
+       para dar espaço à apresentação mobile.
+    ========================================== */
+
+    /* Oculta o painel de história desktop */
     .painel-historia {
         display: none;
         width: 85%;
@@ -436,15 +475,23 @@ button {
         max-height: 600px;
     }
 
+    /* Oculta as imagens dos personagens */
     .imagem-artorias,
     .imagem-ornstein {
         display: none;
     }
 
+    /* ==========================================
+       HISTÓRIAS MOBILE
+       Ativa a estrutura de apresentação das
+       histórias adaptada para telas pequenas.
+    ========================================== */
+
     .historia-mobile {
         display: block;
     }
 
+    /* Organização dos cartões */
     .miniaturas-historia {
         display: flex;
         justify-content: center;
@@ -454,6 +501,7 @@ button {
         box-sizing: border-box;
     }
 
+    /* Aparência dos cartões */
     .miniatura-historia {
         min-height: 320px;
         background-color: rgba(15, 10, 7, 0.75);
@@ -467,28 +515,39 @@ button {
         animation: flutuar 4s ease-in-out infinite;
     }
 
+        /* Imagem e animação do segundo cartão */
         .miniatura-historia:last-child {
             background-image: url("../images/ornstein2.jpg");
             animation-delay: 1.7s;
         }
 
+        /* Títulos dos cartões */
         .miniatura-historia h3 {
             color: #e8b66a;
             text-shadow: 2px 2px 4px #000000;
         }
 
+    /* ==========================================
+       REDES SOCIAIS - CELULAR
+       Reposiciona os ícones abaixo das histórias
+       e organiza os links em uma linha horizontal.
+    ========================================== */
+
+    /* Posicionamento do conjunto */
     .redes-sociais {
         position: static;
         margin-top: 30px;
         width: 100%;
     }
 
+        /* Organização horizontal dos ícones */
         .redes-sociais ul {
             flex-direction: row;
             justify-content: center;
             gap: 18px;
         }
 
+    /* Redimensionamento dos ícones */
     .icone-social {
         width: 28px;
         height: 28px;
@@ -498,56 +557,99 @@ button {
 /* MOBILE HORIZONTAL */
 @media (max-height: 480px) and (orientation: landscape) {
 
+    /* ==========================================
+       ESTRUTURA GERAL - CELULAR HORIZONTAL
+       Ajusta a altura mínima, o comportamento
+       da página e o posicionamento do fundo.
+    ========================================== */
+
     body {
         min-height: 100vh;
         height: auto;
         background-position: center;
     }
 
+    /* ==========================================
+       CABEÇALHO - CELULAR HORIZONTAL
+       Redimensiona o título e a assinatura
+       para telas com pouca altura disponível.
+    ========================================== */
+
+    /* Título principal */
     h1 {
         font-size: 28px;
         margin-top: 10px;
     }
 
+    /* Assinatura do desenvolvedor */
     .assinatura {
         font-size: 9px;
         margin-top: 5px;
     }
 
+    /* ==========================================
+       MENU DE NAVEGAÇÃO - CELULAR HORIZONTAL
+       Ajusta o espaçamento e o tamanho dos
+       botões para aproveitar a largura da tela.
+    ========================================== */
+
+    /* Espaçamento superior do menu */
     nav {
         margin-top: 15px;
     }
 
+        /* Organização dos itens */
         nav ul {
             gap: 12px;
             flex-wrap: wrap;
         }
 
+        /* Ajuste dos botões */
         nav a {
             font-size: 11px;
             padding: 5px 8px;
         }
 
+    /* ==========================================
+       CONTEÚDO PRINCIPAL - CELULAR HORIZONTAL
+       Ajusta o espaçamento superior da área
+       principal para telas na orientação paisagem.
+    ========================================== */
+
     main {
         margin-top: 15px;
     }
 
-    /* Esconde os elementos exclusivos do desktop */
+    /* ==========================================
+       EXIBIÇÃO DOS ELEMENTOS - CELULAR HORIZONTAL
+       Oculta os elementos exclusivos do desktop
+       e ativa a apresentação adaptada para mobile.
+    ========================================== */
+
+    /* Oculta o painel de história desktop */
     .painel-historia {
         display: none;
     }
 
+    /* Oculta as imagens dos personagens */
     .imagem-artorias,
     .imagem-ornstein {
         display: none;
     }
 
-    /* Ativa a versão mobile */
+    /* Ativa a versão mobile das histórias */
     .historia-mobile {
         display: block;
         width: 100%;
     }
 
+    /* ==========================================
+       ORGANIZAÇÃO DOS CARTÕES - CELULAR HORIZONTAL
+       Alinha as miniaturas das histórias lado
+       a lado e controla o espaço entre elas.
+    ========================================== */
+
+    /* Contêiner das miniaturas */
     .miniaturas-historia {
         display: flex;
         justify-content: center;
@@ -557,11 +659,19 @@ button {
         box-sizing: border-box;
     }
 
+    /* ==========================================
+       MINIATURAS DAS HISTÓRIAS - CELULAR HORIZONTAL
+       Define as dimensões, imagens de fundo,
+       aparência e animação dos cartões.
+    ========================================== */
+
+    /* Aparência individual dos cartões */
     .miniatura-historia {
         width: 42%;
         height: 55vh;
         min-height: 150px;
         padding: 8px;
+        box-sizing: border-box;
         background-color: rgba(15, 10, 7, 0.75);
         border: 1px solid #d09a45;
         border-radius: 10px;
@@ -573,17 +683,26 @@ button {
         animation: flutuar 4s ease-in-out infinite;
     }
 
+        /* Imagem e animação do segundo cartão */
         .miniatura-historia:last-child {
             background-image: url("../images/ornstein2.jpg");
             animation-delay: 1s;
         }
 
+        /* Títulos dos cartões */
         .miniatura-historia h3 {
             color: #e8b66a;
             text-shadow: 2px 2px 4px #000000;
             font-size: 15px;
         }
 
+    /* ==========================================
+       REDES SOCIAIS - CELULAR HORIZONTAL
+       Reposiciona os ícones abaixo das histórias
+       e ajusta suas dimensões para telas baixas.
+    ========================================== */
+
+    /* Posicionamento do conjunto */
     .redes-sociais {
         position: static;
         transform: none;
@@ -591,12 +710,14 @@ button {
         width: 100%;
     }
 
+        /* Organização horizontal dos ícones */
         .redes-sociais ul {
             flex-direction: row;
             justify-content: center;
             gap: 18px;
         }
 
+    /* Dimensões dos ícones */
     .icone-social {
         width: 25px;
         height: 25px;
